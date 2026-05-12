@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel da Horta</title>
+    <link rel="stylesheet" href="style-painel.css">
+    <link rel="stylesheet" href="style-novoPlantio.css">
+    <link rel="stylesheet" href="style-mapadeHortas.css">
+</head>
+<body>
+
+    <div class="painel-bg">
+    <header class="header-menu">
+        <div class="logo-mini"><img src="Logo.png" alt="Logo"></div>
+         <nav class="nav-links">
+                <button onclick="window.location.href='PainelControle.html'">Painel de Controle</button>
+                <button onclick="window.location.href='novoPlantio.html'">Novo Plantio</button>
+                <button onclick="window.location.href='MapadeHortas.html'">Mapa de Hortas</button>
+                 <button onclick="window.location.href='index.html'">Sair</button>
+        </nav>
+    </header>
+
+<div class="painel-bg">
+   <div class="container">
+        <header>
+            <h1>🌿 Minha Horta Digital</h1>
+            <p>Gerencie suas regas e colheitas</p>
+        </header>
+
+        <section class="form-container">
+            <input type="text" id="nomePlanta" placeholder="Nome da planta (ex: Manjericão)">
+            <input type="number" id="freqRega" placeholder="Regar a cada (dias)">
+            <input type="date" id="dataColheita" title="Data prevista de colheita">
+            <button onclick="adicionarPlanta()">Adicionar Plantio</button>
+        </section>
+
+        <main id="painelHorta" class="grid-horta">
+            <!-- Os cards de plantas aparecerão aqui -->
+        </main>
+    </div>
+        
+
+    
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

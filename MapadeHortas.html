@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Hortas - Horta Digital</title>
+    <!-- CSS do Mapa (Leaflet) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="style-painel.css">
+</head>
+<body>
+
+    <div class="painel-bg">
+    <header class="header-menu">
+        <div class="logo-mini"><img src="Logo.png" alt="Logo"></div>
+        <nav class="nav-links">
+                <button onclick="window.location.href='PainelControle.html'">Painel de Controle</button>
+                <button onclick="window.location.href='novoPlantio.html'">Novo Plantio</button>
+                <button onclick="window.location.href='MapadeHortas.html'">Mapa de Hortas</button>
+                <button onclick="window.location.href='index.html'">Sair</button>
+        </nav>
+        </nav>
+        <link rel="stylesheet" href="style-novoPlantio.css">
+    </header>
+
+    <div class="container">
+        <header>
+            <h1>📍 Mapa de Hortas Urbanas</h1>
+            <nav style="margin-top: 10px;">
+            </nav>
+        </header>
+
+        <div class="container-mapa">
+            <p>Visualize as hortas comunitárias e os seus canteiros próximos.</p>
+            <!-- O mapa será injetado aqui -->
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <!-- Scripts do Mapa -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29634.440862700645!2d-50.947996212158166!3d-21.80713932769517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9494234ca0018429%3A0x8044326ea797765d!2sOvos%20Caipirinha!5e0!3m2!1spt-BR!2sbr!4v1778007115615!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <script src="script.js"></script>
+</body>
+</html>
+
